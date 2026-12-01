@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.soldaticnonnu18/france-data-agent",
+  "title": "France Data Agent",
+  "description": "Affiliate product search for genuine shopper requests via Feedico. Authorized pilot access.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://france-data-agent.soldatinconnu18.workers.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer access token issued to an approved integration by France Data Agent.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Soldaticnonnu18/france-data-agent-mcp",
+    "source": "github"
+  }
+}
